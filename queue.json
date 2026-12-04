@@ -4363,6 +4363,36 @@
    "youtube": "https://youtu.be/NJvbSWCN_VE",
    "instagram": "https://www.instagram.com/reel/DghiY_vuiYH/",
    "posted_at": "2026-12-04T10:54:37+00:00"
+  },
+  {
+   "kind": "clip",
+   "after": "FIL14",
+   "yt_description": "📺 전체 정리: {long:FIL14}\n📚 회로이론 모아보기: {playlist:circuit}\n🔌 무료 사이트 '보이는 회로이론': https://tjguswns6891-blip.github.io/test1/circuit/",
+   "yt_tags": "필터,필터 설계,주파수 선택 회로,저역통과 필터,고역통과 필터,대역통과 필터,대역저지 필터,차단 주파수,중심 주파수,양호도,Q factor,회로이론,전기회로,회로해석,전기전자,전자공학,전기공학,전기기사,공대생,공대,대학생,전공공부,시험공부,기말고사,shorts",
+   "playlist": "회로이론 한눈에 (쇼츠 + 단원 정리)",
+   "id": "FIL14-4",
+   "at": "2026-12-04T21:20:00+09:00",
+   "short": "필터14장/쇼츠_D.mp4",
+   "reel": "필터14장/릴스_D.mp4",
+   "cover": "필터14장/cover_D.png",
+   "yt_title": "Q factor 키우려면 R을 키울까 줄일까? 직렬·병렬 정반대 #shorts #회로이론 #양호도",
+   "ig_caption": "전기전자 주목⚡ 필터를 뾰족하게 하려면 R을 줄일까 키울까?\n\n직렬은 줄이고 병렬은 키워요. Q 식이 서로 역수 꼴.\n\n📌 시험 전에 저장 📌\n\n💬 팔로우하고 댓글에 '회로' 남겨 주시면, DM으로 사이트 링크 보내 드릴게요\n\n#회로이론 #양호도 #필터 #전기기사 #공대생",
+   "status": "pending"
+  },
+  {
+   "kind": "clip",
+   "after": "FIL14",
+   "yt_description": "📺 전체 정리: {long:FIL14}\n📚 회로이론 모아보기: {playlist:circuit}\n🔌 무료 사이트 '보이는 회로이론': https://tjguswns6891-blip.github.io/test1/circuit/",
+   "yt_tags": "필터,필터 설계,주파수 선택 회로,저역통과 필터,고역통과 필터,대역통과 필터,대역저지 필터,차단 주파수,중심 주파수,양호도,Q factor,회로이론,전기회로,회로해석,전기전자,전자공학,전기공학,전기기사,공대생,공대,대학생,전공공부,시험공부,기말고사,shorts",
+   "playlist": "회로이론 한눈에 (쇼츠 + 단원 정리)",
+   "id": "FIL14-5",
+   "at": "2026-12-04T21:20:00+09:00",
+   "short": "필터14장/쇼츠_E.mp4",
+   "reel": "필터14장/릴스_E.mp4",
+   "cover": "필터14장/cover_E.png",
+   "yt_title": "필터 부하 효과, 달면 차단 주파수 반토막 #shorts #회로이론 #필터",
+   "ig_caption": "전기전자 주목⚡ 필터에 부하 하나 달았더니 차단 주파수가 15kHz → 7.5kHz.\n\n수동 필터의 한계라 연산증폭기 필터를 써요.\n\n같은 과 친구 태그해 주세요\n\n💬 팔로우하고 댓글에 '회로' 남겨 주시면, DM으로 사이트 링크 보내 드릴게요\n\n#회로이론 #필터 #연산증폭기 #전기기사 #공대생",
+   "status": "pending"
   }
  ]
 }
