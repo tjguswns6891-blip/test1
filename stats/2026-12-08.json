@@ -9,8 +9,8 @@
     "title": "원작에 없던 새 시스템 총집합 | 포켓몬스터 하트골드 3D 리메이크 6편",
     "date": "2026-12-07",
     "duration": "PT4M13S",
-    "views": 0,
-    "likes": 0,
+    "views": 2,
+    "likes": 1,
     "comments": 0
    },
    {
@@ -18,7 +18,7 @@
     "title": "칠색조를 타고 성도 하늘을 직접 난다 #shorts #포켓몬 #하트골드",
     "date": "2026-12-07",
     "duration": "PT43S",
-    "views": 0,
+    "views": 16,
     "likes": 0,
     "comments": 0
    },
@@ -1170,7 +1170,7 @@
     "title": "반전 증폭기, 저항 두 개로 신호 10배 #shorts #회로이론 #연산증폭기",
     "date": "2026-11-07",
     "duration": "PT20S",
-    "views": 1167,
+    "views": 1168,
     "likes": 2,
     "comments": 0
    },
@@ -1179,7 +1179,7 @@
     "title": "가상 단락, 닿지 않았는데 전압이 같다? #shorts #회로이론 #옵앰프",
     "date": "2026-11-07",
     "duration": "PT21S",
-    "views": 1083,
+    "views": 1084,
     "likes": 3,
     "comments": 0
    },
@@ -1188,7 +1188,7 @@
     "title": "연산증폭기 2분 40초 정리 | 반전·비반전·가산·차동 증폭기",
     "date": "2026-11-07",
     "duration": "PT2M42S",
-    "views": 86,
+    "views": 85,
     "likes": 2,
     "comments": 1
    },
@@ -1260,7 +1260,7 @@
     "title": "휴대폰에서도 돌아가요 | 포켓몬 블랙 AI 3D 리메이크 7편 웹 버전과 모바일",
     "date": "2026-11-05",
     "duration": "PT1M46S",
-    "views": 20630,
+    "views": 20631,
     "likes": 163,
     "comments": 35
    },
@@ -1269,7 +1269,7 @@
     "title": "3D 포켓몬 블랙, 이제 휴대폰에서도 돌아가요 #shorts #포켓몬 #팬게임",
     "date": "2026-11-05",
     "duration": "PT30S",
-    "views": 1580,
+    "views": 1581,
     "likes": 14,
     "comments": 0
    },
@@ -2944,16 +2944,29 @@
   "followers": 8442,
   "media": [
    {
-    "id": "17981442162176615",
-    "title": "칠색조를 타고 성도 하늘을 직접 난다",
+    "id": "18120243971594424",
+    "title": "인주시티 불탄탑 아래 잠든 라이코·앤테이·스이쿤 🔥⚡💧",
     "date": "2026-12-07",
-    "type": "VIDEO",
-    "link": "https://www.instagram.com/reel/DgqeXwUBLO0/",
+    "type": "CAROUSEL_ALBUM",
+    "link": "https://www.instagram.com/p/Dgqfz1EGX7j/",
     "likes": 0,
     "comments": 0,
     "views": 0,
     "reach": 0,
     "saved": 0,
+    "shares": 0
+   },
+   {
+    "id": "17981442162176615",
+    "title": "칠색조를 타고 성도 하늘을 직접 난다",
+    "date": "2026-12-07",
+    "type": "VIDEO",
+    "link": "https://www.instagram.com/reel/DgqeXwUBLO0/",
+    "likes": 1,
+    "comments": 0,
+    "views": 177,
+    "reach": 0,
+    "saved": 1,
     "shares": 0
    },
    {
@@ -2964,7 +2977,7 @@
     "link": "https://www.instagram.com/p/Dgl1qZLjonK/",
     "likes": 74,
     "comments": 6,
-    "views": 13055,
+    "views": 13060,
     "reach": 3941,
     "saved": 12,
     "shares": 4
@@ -2990,7 +3003,7 @@
     "link": "https://www.instagram.com/reel/DghrxxGJMZE/",
     "likes": 19,
     "comments": 0,
-    "views": 3640,
+    "views": 3641,
     "reach": 2659,
     "saved": 12,
     "shares": 15
@@ -3120,7 +3133,7 @@
     "link": "https://www.instagram.com/p/DgRO1kfgBFB/",
     "likes": 50,
     "comments": 16,
-    "views": 12192,
+    "views": 12197,
     "reach": 4267,
     "saved": 11,
     "shares": 6
@@ -3133,7 +3146,7 @@
     "link": "https://www.instagram.com/reel/DgROre9gfOy/",
     "likes": 19,
     "comments": 9,
-    "views": 3858,
+    "views": 3859,
     "reach": 3001,
     "saved": 4,
     "shares": 2
@@ -3238,7 +3251,7 @@
     "likes": 55,
     "comments": 68,
     "views": 8292,
-    "reach": 6495,
+    "reach": 6498,
     "saved": 17,
     "shares": 47
    },
@@ -3263,7 +3276,7 @@
     "link": "https://www.instagram.com/reel/DgL1ZPSiDK1/",
     "likes": 146,
     "comments": 143,
-    "views": 18198,
+    "views": 18199,
     "reach": 14776,
     "saved": 73,
     "shares": 106
@@ -3289,7 +3302,7 @@
     "link": "https://www.instagram.com/p/DgL0Qk_l2OL/",
     "likes": 20,
     "comments": 5,
-    "views": 9320,
+    "views": 9323,
     "reach": 3391,
     "saved": 7,
     "shares": 2
@@ -3406,7 +3419,7 @@
     "link": "https://www.instagram.com/reel/DgHSFlxHF2k/",
     "likes": 25,
     "comments": 26,
-    "views": 6376,
+    "views": 6377,
     "reach": 4469,
     "saved": 10,
     "shares": 4
@@ -3614,7 +3627,7 @@
     "link": "https://www.instagram.com/p/DgElTjEkb7T/",
     "likes": 85,
     "comments": 154,
-    "views": 15782,
+    "views": 15783,
     "reach": 6969,
     "saved": 40,
     "shares": 28
@@ -3693,7 +3706,7 @@
     "likes": 49,
     "comments": 10,
     "views": 8844,
-    "reach": 7283,
+    "reach": 7284,
     "saved": 17,
     "shares": 26
    },
@@ -3757,7 +3770,7 @@
     "link": "https://www.instagram.com/p/Df8TvI6lfIU/",
     "likes": 2008,
     "comments": 2841,
-    "views": 259517,
+    "views": 259523,
     "reach": 136612,
     "saved": 2489,
     "shares": 7688
@@ -4784,9 +4797,9 @@
     "link": "https://www.instagram.com/reel/DfYqQRACSA4/",
     "likes": 931,
     "comments": 1308,
-    "views": 111650,
+    "views": 111653,
     "reach": 94530,
-    "saved": 787,
+    "saved": 788,
     "shares": 2322
    },
    {
@@ -5005,7 +5018,7 @@
     "link": "https://www.instagram.com/p/DfVrspdjfW5/",
     "likes": 465,
     "comments": 848,
-    "views": 46501,
+    "views": 46504,
     "reach": 27555,
     "saved": 910,
     "shares": 357
@@ -6827,19 +6840,6 @@
     "comments": 0,
     "views": 400,
     "reach": 338,
-    "saved": 0,
-    "shares": 0
-   },
-   {
-    "id": "18364352611300142",
-    "title": "이 신발 끈, 불량 아니에요🤔",
-    "date": "2026-10-13",
-    "type": "VIDEO",
-    "link": "https://www.instagram.com/reel/DebdPuiNmH5/",
-    "likes": 1,
-    "comments": 0,
-    "views": 544,
-    "reach": 453,
     "saved": 0,
     "shares": 0
    }
