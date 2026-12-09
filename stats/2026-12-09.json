@@ -5,6 +5,24 @@
   "views": 794399,
   "videos": [
    {
+    "id": "39hr9QEGrNc",
+    "title": "능동 저역·고역 통과, 커패시터 자리 하나 차이 #shorts #회로이론 #능동필터",
+    "date": "2026-12-09",
+    "duration": "PT21S",
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   },
+   {
+    "id": "3XsvE9s0jJ0",
+    "title": "버터워스 필터 3분 정리 | 고차 필터·살렌-키·차수·트윈 T (능동 필터 2편)",
+    "date": "2026-12-09",
+    "duration": "PT3M13S",
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   },
+   {
     "id": "qfy7kUMVuhg",
     "title": "능동 필터 3분 정리 | OP amp 저역·고역 통과, 스케일링, 대역 필터 (회로이론 15장 1편)",
     "date": "2026-12-09",
@@ -18,7 +36,7 @@
     "title": "능동 필터, 필터에 OP amp 넣는 이유 3가지 #shorts #회로이론 #능동필터",
     "date": "2026-12-09",
     "duration": "PT20S",
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0
    },
@@ -27,7 +45,7 @@
     "title": "원작에 없던 새 시스템 총집합 | 포켓몬스터 하트골드 3D 리메이크 6편",
     "date": "2026-12-07",
     "duration": "PT4M13S",
-    "views": 5785,
+    "views": 5787,
     "likes": 25,
     "comments": 5
    },
@@ -1355,15 +1373,6 @@
     "comments": 0
    },
    {
-    "id": "bP4oaOp0R24",
-    "title": "변압기 전류비, 전압 낮추면 전류는 10배 #shorts #회로이론 #변압기",
-    "date": "2026-11-04",
-    "duration": "PT21S",
-    "views": 1203,
-    "likes": 9,
-    "comments": 0
-   },
-   {
     "id": "BsSSWKfwoVo",
     "title": "점 규칙, 코일 옆 점 무슨 뜻? #shorts #회로이론 #상호인덕턴스",
     "date": "2026-11-04",
@@ -1371,6 +1380,15 @@
     "views": 1200,
     "likes": 2,
     "comments": 0
+   },
+   {
+    "id": "8nl1nAOjwPo",
+    "title": "원작 지도 그대로 칠한 3D 하나지방, 블랙시티와 사계절 #shorts #포켓몬 #팬게임",
+    "date": "2026-11-03",
+    "duration": "PT37S",
+    "views": 1311,
+    "likes": 16,
+    "comments": 4
    },
    {
     "id": "LCaNccvss4Q",
@@ -1787,22 +1805,22 @@
     "comments": 0
    },
    {
-    "id": "pW1FNGOPHP4",
-    "title": "포켓몬배틀까지 구현! | 포켓몬스터 5세대 3D리메이크 2편 마름꽃마을",
-    "date": "2026-10-26",
-    "duration": "PT1M35S",
-    "views": 1507,
-    "likes": 6,
-    "comments": 2
+    "id": "he4glMHux6I",
+    "title": "스위치 문제, t=0⁻ → 0⁺ → ∞ 세 단계면 끝 #shorts #회로이론 #과도응답",
+    "date": "2026-10-27",
+    "duration": "PT21S",
+    "views": 154,
+    "likes": 1,
+    "comments": 0
    },
    {
-    "id": "lBnrYHpoCk4",
-    "title": "도형으로 시작한 포켓몬 3D 리메이크 #shorts #포켓몬 #팬게임",
-    "date": "2026-10-26",
-    "duration": "PT40S",
-    "views": 1095,
-    "likes": 8,
-    "comments": 4
+    "id": "8HbxwU9BaXc",
+    "title": "RL 회로, 인덕터는 전류를 붙잡는다 τ = L/R #shorts #회로이론 #RL회로",
+    "date": "2026-10-27",
+    "duration": "PT20S",
+    "views": 301,
+    "likes": 2,
+    "comments": 0
    },
    {
     "id": "qnoNBSrXvGY",
@@ -2962,16 +2980,29 @@
   "followers": 8439,
   "media": [
    {
-    "id": "17918133897488337",
-    "title": "전기전자 주목⚡ 필터에 굳이 OP amp를 넣는 이유?",
+    "id": "18128475307712642",
+    "title": "전기전자 주목⚡ 같은 OP amp 회로인데 커패시터 자리 하나로 저역↔고역이 뒤집혀요.",
     "date": "2026-12-09",
     "type": "VIDEO",
-    "link": "https://www.instagram.com/reel/DguMfMqNx5O/",
+    "link": "https://www.instagram.com/reel/DguND43hZWT/",
     "likes": 0,
     "comments": 0,
     "views": 0,
     "reach": 0,
     "saved": 0,
+    "shares": 0
+   },
+   {
+    "id": "17918133897488337",
+    "title": "전기전자 주목⚡ 필터에 굳이 OP amp를 넣는 이유?",
+    "date": "2026-12-09",
+    "type": "VIDEO",
+    "link": "https://www.instagram.com/reel/DguMfMqNx5O/",
+    "likes": 1,
+    "comments": 0,
+    "views": 112,
+    "reach": 0,
+    "saved": 1,
     "shares": 0
    },
    {
@@ -2982,7 +3013,7 @@
     "link": "https://www.instagram.com/p/Dgl1qZLjonK/",
     "likes": 75,
     "comments": 6,
-    "views": 13740,
+    "views": 13741,
     "reach": 4142,
     "saved": 12,
     "shares": 4
@@ -3035,7 +3066,7 @@
     "likes": 13,
     "comments": 0,
     "views": 3071,
-    "reach": 1915,
+    "reach": 1920,
     "saved": 1,
     "shares": 4
    },
@@ -3047,7 +3078,7 @@
     "link": "https://www.instagram.com/reel/DgXeAfvtKmx/",
     "likes": 308,
     "comments": 343,
-    "views": 9500,
+    "views": 9502,
     "reach": 6727,
     "saved": 87,
     "shares": 139
@@ -3061,7 +3092,7 @@
     "likes": 13,
     "comments": 20,
     "views": 5839,
-    "reach": 4505,
+    "reach": 4514,
     "saved": 8,
     "shares": 0
    },
@@ -3126,7 +3157,7 @@
     "likes": 8,
     "comments": 2,
     "views": 4422,
-    "reach": 3636,
+    "reach": 3642,
     "saved": 6,
     "shares": 3
    },
@@ -3136,9 +3167,9 @@
     "date": "2026-11-28",
     "type": "CAROUSEL_ALBUM",
     "link": "https://www.instagram.com/p/DgRO1kfgBFB/",
-    "likes": 52,
+    "likes": 53,
     "comments": 16,
-    "views": 12452,
+    "views": 12455,
     "reach": 4399,
     "saved": 12,
     "shares": 7
@@ -3204,7 +3235,7 @@
     "likes": 11,
     "comments": 0,
     "views": 2648,
-    "reach": 2144,
+    "reach": 2147,
     "saved": 5,
     "shares": 6
    },
@@ -3773,9 +3804,9 @@
     "date": "2026-11-19",
     "type": "CAROUSEL_ALBUM",
     "link": "https://www.instagram.com/p/Df8TvI6lfIU/",
-    "likes": 2027,
+    "likes": 2028,
     "comments": 2867,
-    "views": 260710,
+    "views": 260716,
     "reach": 137277,
     "saved": 2509,
     "shares": 7711
@@ -4802,7 +4833,7 @@
     "link": "https://www.instagram.com/reel/DfYqQRACSA4/",
     "likes": 937,
     "comments": 1313,
-    "views": 112110,
+    "views": 112112,
     "reach": 94906,
     "saved": 793,
     "shares": 2333
@@ -5595,7 +5626,7 @@
     "link": "https://www.instagram.com/reel/DfBXpQZkkzA/",
     "likes": 2009,
     "comments": 45,
-    "views": 122829,
+    "views": 122830,
     "reach": 107969,
     "saved": 653,
     "shares": 2549
@@ -5634,7 +5665,7 @@
     "link": "https://www.instagram.com/reel/De_4Kb7lSR4/",
     "likes": 14573,
     "comments": 192,
-    "views": 339580,
+    "views": 339582,
     "reach": 244118,
     "saved": 5301,
     "shares": 8321
@@ -6845,19 +6876,6 @@
     "comments": 0,
     "views": 400,
     "reach": 340,
-    "saved": 0,
-    "shares": 0
-   },
-   {
-    "id": "18364352611300142",
-    "title": "이 신발 끈, 불량 아니에요🤔",
-    "date": "2026-10-13",
-    "type": "VIDEO",
-    "link": "https://www.instagram.com/reel/DebdPuiNmH5/",
-    "likes": 1,
-    "comments": 0,
-    "views": 545,
-    "reach": 454,
     "saved": 0,
     "shares": 0
    }
