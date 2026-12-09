@@ -5,6 +5,15 @@
   "views": 794399,
   "videos": [
    {
+    "id": "TFmTFlXF1mc",
+    "title": "보드 선도 보고 저항 2개 정하기, 능동 필터 설계 #shorts #회로이론 #보드선도",
+    "date": "2026-12-09",
+    "duration": "PT22S",
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   },
+   {
     "id": "39hr9QEGrNc",
     "title": "능동 저역·고역 통과, 커패시터 자리 하나 차이 #shorts #회로이론 #능동필터",
     "date": "2026-12-09",
@@ -1796,11 +1805,11 @@
     "comments": 0
    },
    {
-    "id": "TZmnBE5Gusc",
-    "title": "롬에서 꺼낸 원작 마름꽃마을 #shorts #포켓몬 #팬게임",
-    "date": "2026-10-26",
-    "duration": "PT31S",
-    "views": 1065,
+    "id": "0iNUyjoPkcQ",
+    "title": "만능 공식 하나로 1차 회로 과도응답 끝 #shorts #회로이론 #과도응답",
+    "date": "2026-10-27",
+    "duration": "PT20S",
+    "views": 236,
     "likes": 2,
     "comments": 0
    },
@@ -1980,7 +1989,7 @@
     "title": "직접 만든 포켓몬스터 5세대 3D 리메이크 [포켓몬스터 블랙•화이트]",
     "date": "2026-10-24",
     "duration": "PT1M41S",
-    "views": 11991,
+    "views": 11999,
     "likes": 51,
     "comments": 8
    },
@@ -2980,14 +2989,27 @@
   "followers": 8439,
   "media": [
    {
+    "id": "18661284058049194",
+    "title": "전기전자 주목⚡ 보드 선도만 보고 저항 2개를 정해요.",
+    "date": "2026-12-09",
+    "type": "VIDEO",
+    "link": "https://www.instagram.com/reel/DguNdVJR2RN/",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0
+   },
+   {
     "id": "18128475307712642",
     "title": "전기전자 주목⚡ 같은 OP amp 회로인데 커패시터 자리 하나로 저역↔고역이 뒤집혀요.",
     "date": "2026-12-09",
     "type": "VIDEO",
     "link": "https://www.instagram.com/reel/DguND43hZWT/",
-    "likes": 0,
+    "likes": 1,
     "comments": 0,
-    "views": 0,
+    "views": 41,
     "reach": 0,
     "saved": 0,
     "shares": 0
@@ -3000,7 +3022,7 @@
     "link": "https://www.instagram.com/reel/DguMfMqNx5O/",
     "likes": 1,
     "comments": 0,
-    "views": 112,
+    "views": 152,
     "reach": 0,
     "saved": 1,
     "shares": 0
@@ -3013,7 +3035,7 @@
     "link": "https://www.instagram.com/p/Dgl1qZLjonK/",
     "likes": 75,
     "comments": 6,
-    "views": 13741,
+    "views": 13742,
     "reach": 4142,
     "saved": 12,
     "shares": 4
@@ -3026,7 +3048,7 @@
     "link": "https://www.instagram.com/reel/DghsEsSTOu5/",
     "likes": 12,
     "comments": 0,
-    "views": 3308,
+    "views": 3309,
     "reach": 2447,
     "saved": 7,
     "shares": 1
@@ -3130,7 +3152,7 @@
     "link": "https://www.instagram.com/reel/DgRgoDnhiT3/",
     "likes": 5,
     "comments": 0,
-    "views": 2682,
+    "views": 2683,
     "reach": 1813,
     "saved": 0,
     "shares": 0
@@ -4833,7 +4855,7 @@
     "link": "https://www.instagram.com/reel/DfYqQRACSA4/",
     "likes": 937,
     "comments": 1313,
-    "views": 112112,
+    "views": 112115,
     "reach": 94906,
     "saved": 793,
     "shares": 2333
@@ -5624,7 +5646,7 @@
     "date": "2026-10-28",
     "type": "VIDEO",
     "link": "https://www.instagram.com/reel/DfBXpQZkkzA/",
-    "likes": 2009,
+    "likes": 2008,
     "comments": 45,
     "views": 122830,
     "reach": 107969,
@@ -6864,19 +6886,6 @@
     "views": 2407,
     "reach": 2104,
     "saved": 2,
-    "shares": 0
-   },
-   {
-    "id": "17998018118826406",
-    "title": "온러닝의 첫 쿠션은 정원 호스였다?!",
-    "date": "2026-10-13",
-    "type": "VIDEO",
-    "link": "https://www.instagram.com/reel/DebdTPvPj4g/",
-    "likes": 1,
-    "comments": 0,
-    "views": 400,
-    "reach": 340,
-    "saved": 0,
     "shares": 0
    }
   ],
