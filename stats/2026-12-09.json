@@ -5,6 +5,15 @@
   "views": 794399,
   "videos": [
    {
+    "id": "icPU41HNyCM",
+    "title": "필터 스케일링, 1Ω·1F로 설계하는 이유 #shorts #회로이론 #필터설계",
+    "date": "2026-12-09",
+    "duration": "PT20S",
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   },
+   {
     "id": "TFmTFlXF1mc",
     "title": "보드 선도 보고 저항 2개 정하기, 능동 필터 설계 #shorts #회로이론 #보드선도",
     "date": "2026-12-09",
@@ -18,7 +27,7 @@
     "title": "능동 저역·고역 통과, 커패시터 자리 하나 차이 #shorts #회로이론 #능동필터",
     "date": "2026-12-09",
     "duration": "PT21S",
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0
    },
@@ -45,7 +54,7 @@
     "title": "능동 필터, 필터에 OP amp 넣는 이유 3가지 #shorts #회로이론 #능동필터",
     "date": "2026-12-09",
     "duration": "PT20S",
-    "views": 1,
+    "views": 2,
     "likes": 0,
     "comments": 0
    },
@@ -54,7 +63,7 @@
     "title": "원작에 없던 새 시스템 총집합 | 포켓몬스터 하트골드 3D 리메이크 6편",
     "date": "2026-12-07",
     "duration": "PT4M13S",
-    "views": 5787,
+    "views": 5790,
     "likes": 25,
     "comments": 5
    },
@@ -1796,15 +1805,6 @@
     "comments": 0
    },
    {
-    "id": "BmGVx-FLBAo",
-    "title": "한 시간 만에 만든 포켓몬 배틀 #shorts #포켓몬 #팬게임",
-    "date": "2026-10-27",
-    "duration": "PT35S",
-    "views": 1010,
-    "likes": 5,
-    "comments": 0
-   },
-   {
     "id": "0iNUyjoPkcQ",
     "title": "만능 공식 하나로 1차 회로 과도응답 끝 #shorts #회로이론 #과도응답",
     "date": "2026-10-27",
@@ -1830,6 +1830,15 @@
     "views": 301,
     "likes": 2,
     "comments": 0
+   },
+   {
+    "id": "pW1FNGOPHP4",
+    "title": "포켓몬배틀까지 구현! | 포켓몬스터 5세대 3D리메이크 2편 마름꽃마을",
+    "date": "2026-10-26",
+    "duration": "PT1M35S",
+    "views": 1507,
+    "likes": 6,
+    "comments": 2
    },
    {
     "id": "qnoNBSrXvGY",
@@ -1989,7 +1998,7 @@
     "title": "직접 만든 포켓몬스터 5세대 3D 리메이크 [포켓몬스터 블랙•화이트]",
     "date": "2026-10-24",
     "duration": "PT1M41S",
-    "views": 11999,
+    "views": 11991,
     "likes": 51,
     "comments": 8
    },
@@ -2529,7 +2538,7 @@
     "title": "페이저 아직도 외우세요? 돌아가는 화살표면 끝 #shorts #회로이론 #페이저",
     "date": "2026-10-09",
     "duration": "PT11S",
-    "views": 1580,
+    "views": 1582,
     "likes": 8,
     "comments": 1
    },
@@ -2989,14 +2998,27 @@
   "followers": 8439,
   "media": [
    {
+    "id": "18124819709097480",
+    "title": "전기전자 주목⚡ 필터는 1Ω·1F로 먼저 설계하고, 곱셈 두 번(kf, km)으로 실제 부품이 돼요.",
+    "date": "2026-12-09",
+    "type": "VIDEO",
+    "link": "https://www.instagram.com/reel/DguNynOyRTt/",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0
+   },
+   {
     "id": "18661284058049194",
     "title": "전기전자 주목⚡ 보드 선도만 보고 저항 2개를 정해요.",
     "date": "2026-12-09",
     "type": "VIDEO",
     "link": "https://www.instagram.com/reel/DguNdVJR2RN/",
-    "likes": 0,
+    "likes": 1,
     "comments": 0,
-    "views": 0,
+    "views": 19,
     "reach": 0,
     "saved": 0,
     "shares": 0
@@ -3009,7 +3031,7 @@
     "link": "https://www.instagram.com/reel/DguND43hZWT/",
     "likes": 1,
     "comments": 0,
-    "views": 41,
+    "views": 80,
     "reach": 0,
     "saved": 0,
     "shares": 0
@@ -3022,7 +3044,7 @@
     "link": "https://www.instagram.com/reel/DguMfMqNx5O/",
     "likes": 1,
     "comments": 0,
-    "views": 152,
+    "views": 186,
     "reach": 0,
     "saved": 1,
     "shares": 0
@@ -3036,7 +3058,7 @@
     "likes": 75,
     "comments": 6,
     "views": 13742,
-    "reach": 4142,
+    "reach": 4150,
     "saved": 12,
     "shares": 4
    },
@@ -3048,7 +3070,7 @@
     "link": "https://www.instagram.com/reel/DghsEsSTOu5/",
     "likes": 12,
     "comments": 0,
-    "views": 3309,
+    "views": 3310,
     "reach": 2447,
     "saved": 7,
     "shares": 1
@@ -3854,8 +3876,8 @@
     "link": "https://www.instagram.com/p/Df6CNueAPAB/",
     "likes": 129,
     "comments": 175,
-    "views": 21491,
-    "reach": 8814,
+    "views": 21492,
+    "reach": 8817,
     "saved": 67,
     "shares": 98
    },
@@ -4853,9 +4875,9 @@
     "date": "2026-11-06",
     "type": "VIDEO",
     "link": "https://www.instagram.com/reel/DfYqQRACSA4/",
-    "likes": 937,
+    "likes": 938,
     "comments": 1313,
-    "views": 112115,
+    "views": 112116,
     "reach": 94906,
     "saved": 793,
     "shares": 2333
@@ -5076,7 +5098,7 @@
     "link": "https://www.instagram.com/p/DfVrspdjfW5/",
     "likes": 467,
     "comments": 857,
-    "views": 46866,
+    "views": 46869,
     "reach": 27851,
     "saved": 924,
     "shares": 358
@@ -6874,19 +6896,6 @@
     "reach": 669,
     "saved": 13,
     "shares": 9
-   },
-   {
-    "id": "18094781390156718",
-    "title": "대학생이 파프 신는 가장 현실적인 방법👟",
-    "date": "2026-10-13",
-    "type": "VIDEO",
-    "link": "https://www.instagram.com/reel/DebdjdoPqa4/",
-    "likes": 4,
-    "comments": 0,
-    "views": 2407,
-    "reach": 2104,
-    "saved": 2,
-    "shares": 0
    }
   ],
   "follower_gain_by_day": {
