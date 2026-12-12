@@ -5,6 +5,15 @@
   "views": 801629,
   "videos": [
    {
+    "id": "bWbktAAohoE",
+    "title": "버터워스 2차 회로, C 두 개를 한 줄로 #shorts #회로이론 #버터워스",
+    "date": "2026-12-12",
+    "duration": "PT21S",
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   },
+   {
     "id": "aiHdmkY46M0",
     "title": "버터워스 필터, 몇 차든 컷오프는 0.707 #shorts #회로이론 #버터워스",
     "date": "2026-12-12",
@@ -18,7 +27,7 @@
     "title": "필터 4개 이었더니 컷오프 217Hz? 고차 필터 함정 #shorts #회로이론 #필터",
     "date": "2026-12-12",
     "duration": "PT25S",
-    "views": 0,
+    "views": 3,
     "likes": 0,
     "comments": 0
    },
@@ -72,7 +81,7 @@
     "title": "능동 필터 3분 정리 | OP amp 저역·고역 통과, 스케일링, 대역 필터 (회로이론 15장 1편)",
     "date": "2026-12-09",
     "duration": "PT3M",
-    "views": 36,
+    "views": 37,
     "likes": 1,
     "comments": 0
    },
@@ -198,7 +207,7 @@
     "title": "스토리 명장면 모음 | 포켓몬스터 하트골드 3D 리메이크 5편",
     "date": "2026-12-03",
     "duration": "PT4M8S",
-    "views": 5960,
+    "views": 5961,
     "likes": 15,
     "comments": 0
    },
@@ -657,7 +666,7 @@
     "title": "서비스 끝난 게임 서유기전, AI로 다시 만들었습니다 | 서유기전 복원 1편",
     "date": "2026-11-23",
     "duration": "PT2M39S",
-    "views": 788,
+    "views": 792,
     "likes": 15,
     "comments": 3
    },
@@ -1251,7 +1260,7 @@
     "title": "반전 증폭기, 저항 두 개로 신호 10배 #shorts #회로이론 #연산증폭기",
     "date": "2026-11-07",
     "duration": "PT20S",
-    "views": 1222,
+    "views": 1221,
     "likes": 2,
     "comments": 0
    },
@@ -1346,13 +1355,13 @@
     "comments": 35
    },
    {
-    "id": "EQ-LSu9sjPI",
-    "title": "3D 포켓몬 블랙, 이제 휴대폰에서도 돌아가요 #shorts #포켓몬 #팬게임",
+    "id": "CqWeqoMKVFE",
+    "title": "휴대폰에서도 돌아가요 | 포켓몬 블랙 AI 3D 리메이크 7편 웹 버전과 모바일",
     "date": "2026-11-05",
-    "duration": "PT30S",
-    "views": 1633,
-    "likes": 14,
-    "comments": 0
+    "duration": "PT1M46S",
+    "views": 21146,
+    "likes": 163,
+    "comments": 35
    },
    {
     "id": "4DdCwzOiPpE",
@@ -1737,7 +1746,7 @@
     "title": "포켓몬스터 5세대를 3D로 리메이크했습니다 | AI 3D 리메이크 공개 영상",
     "date": "2026-10-27",
     "duration": "PT1M16S",
-    "views": 12430,
+    "views": 12433,
     "likes": 50,
     "comments": 8
    },
@@ -1796,15 +1805,6 @@
     "comments": 0
    },
    {
-    "id": "he4glMHux6I",
-    "title": "스위치 문제, t=0⁻ → 0⁺ → ∞ 세 단계면 끝 #shorts #회로이론 #과도응답",
-    "date": "2026-10-27",
-    "duration": "PT21S",
-    "views": 156,
-    "likes": 1,
-    "comments": 0
-   },
-   {
     "id": "0iNUyjoPkcQ",
     "title": "만능 공식 하나로 1차 회로 과도응답 끝 #shorts #회로이론 #과도응답",
     "date": "2026-10-27",
@@ -1829,6 +1829,15 @@
     "duration": "PT20S",
     "views": 301,
     "likes": 2,
+    "comments": 0
+   },
+   {
+    "id": "zypx_jG3r7c",
+    "title": "레벨업과 포획까지 되는 3D 포켓몬 배틀 #shorts #포켓몬 #팬게임",
+    "date": "2026-10-27",
+    "duration": "PT29S",
+    "views": 1065,
+    "likes": 1,
     "comments": 0
    },
    {
@@ -2025,7 +2034,7 @@
     "title": "직접 만든 포켓몬스터 5세대 3D 리메이크 [포켓몬스터 블랙•화이트]",
     "date": "2026-10-24",
     "duration": "PT1M41S",
-    "views": 12086,
+    "views": 12084,
     "likes": 51,
     "comments": 8
    },
@@ -2246,12 +2255,12 @@
     "comments": 0
    },
    {
-    "id": "r6hgl6bNmHM",
-    "title": "자동차 서스펜션, 수식으로 보면 전기회로랑 똑같다 #shorts #회로이론 #RLC회로",
+    "id": "4xt4BUjJEAs",
+    "title": "딱 63Ω, 이 값만 넣으면 출렁임이 사라진다 #shorts #회로이론 #RLC회로",
     "date": "2026-10-18",
-    "duration": "PT23S",
-    "views": 1101,
-    "likes": 3,
+    "duration": "PT20S",
+    "views": 267,
+    "likes": 1,
     "comments": 0
    },
    {
@@ -3006,7 +3015,7 @@
     "title": "아이폰으로 닌텐도 3ds 게임 즐기는 법 ㄷㄷ",
     "date": "2024-06-15",
     "duration": "PT16S",
-    "views": 165527,
+    "views": 165525,
     "likes": 592,
     "comments": 21
    },
@@ -3025,6 +3034,19 @@
   "followers": 8407,
   "media": [
    {
+    "id": "17982484395156059",
+    "title": "전기전자 주목⚡ 2차 버터워스 필터는 C1 = 2/b, C2 = 1/C1 한 줄이면 끝.",
+    "date": "2026-12-12",
+    "type": "VIDEO",
+    "link": "https://www.instagram.com/reel/Dg19lEKhtW4/",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0
+   },
+   {
     "id": "18117407483234420",
     "title": "전기전자 주목⚡ 버터워스 필터는 몇 차든 컷오프에서 크기가 똑같이 0.707.",
     "date": "2026-12-12",
@@ -3032,7 +3054,7 @@
     "link": "https://www.instagram.com/reel/Dg19PnLB1ny/",
     "likes": 0,
     "comments": 0,
-    "views": 0,
+    "views": 42,
     "reach": 0,
     "saved": 0,
     "shares": 0
@@ -3045,7 +3067,7 @@
     "link": "https://www.instagram.com/reel/Dg184d4B8eN/",
     "likes": 1,
     "comments": 0,
-    "views": 66,
+    "views": 133,
     "reach": 0,
     "saved": 0,
     "shares": 0
@@ -3123,7 +3145,7 @@
     "link": "https://www.instagram.com/p/Dgl1qZLjonK/",
     "likes": 77,
     "comments": 6,
-    "views": 14272,
+    "views": 14273,
     "reach": 4382,
     "saved": 12,
     "shares": 4
@@ -3916,9 +3938,9 @@
     "link": "https://www.instagram.com/p/Df8TvI6lfIU/",
     "likes": 2047,
     "comments": 2889,
-    "views": 262371,
+    "views": 262373,
     "reach": 138438,
-    "saved": 2520,
+    "saved": 2519,
     "shares": 7752
    },
    {
@@ -4943,8 +4965,8 @@
     "link": "https://www.instagram.com/reel/DfYqQRACSA4/",
     "likes": 946,
     "comments": 1332,
-    "views": 113044,
-    "reach": 95515,
+    "views": 113045,
+    "reach": 95597,
     "saved": 804,
     "shares": 2343
    },
@@ -5164,7 +5186,7 @@
     "link": "https://www.instagram.com/p/DfVrspdjfW5/",
     "likes": 472,
     "comments": 882,
-    "views": 47496,
+    "views": 47500,
     "reach": 28327,
     "saved": 943,
     "shares": 365
@@ -6910,19 +6932,6 @@
     "reach": 2073,
     "saved": 9,
     "shares": 21
-   },
-   {
-    "id": "18033929402902553",
-    "title": "엑셀 추세선, 사실 선형대수예요 📈",
-    "date": "2026-10-14",
-    "type": "VIDEO",
-    "link": "https://www.instagram.com/reel/DeeIH_cianm/",
-    "likes": 10,
-    "comments": 0,
-    "views": 2481,
-    "reach": 2231,
-    "saved": 6,
-    "shares": 8
    }
   ],
   "follower_gain_by_day": {
