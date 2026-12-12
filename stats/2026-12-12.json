@@ -5,6 +5,15 @@
   "views": 801629,
   "videos": [
    {
+    "id": "X5iJ0jxaIEw",
+    "title": "노치 필터, 60Hz 잡음만 0으로 (트윈 T) #shorts #회로이론 #노치필터",
+    "date": "2026-12-12",
+    "duration": "PT23S",
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   },
+   {
     "id": "fzT7wNu_gCY",
     "title": "버터워스 차수 3.21? 정답은 4차 #shorts #회로이론 #버터워스",
     "date": "2026-12-12",
@@ -36,7 +45,7 @@
     "title": "필터 4개 이었더니 컷오프 217Hz? 고차 필터 함정 #shorts #회로이론 #필터",
     "date": "2026-12-12",
     "duration": "PT25S",
-    "views": 6,
+    "views": 8,
     "likes": 0,
     "comments": 0
    },
@@ -90,7 +99,7 @@
     "title": "능동 필터 3분 정리 | OP amp 저역·고역 통과, 스케일링, 대역 필터 (회로이론 15장 1편)",
     "date": "2026-12-09",
     "duration": "PT3M",
-    "views": 37,
+    "views": 36,
     "likes": 1,
     "comments": 0
    },
@@ -108,7 +117,7 @@
     "title": "원작에 없던 새 시스템 총집합 | 포켓몬스터 하트골드 3D 리메이크 6편",
     "date": "2026-12-07",
     "duration": "PT4M13S",
-    "views": 8557,
+    "views": 8563,
     "likes": 36,
     "comments": 7
    },
@@ -207,7 +216,7 @@
     "title": "방울탑에 내려오는 칠색조, 3D로 다시 만든 명장면 #shorts #포켓몬 #하트골드",
     "date": "2026-12-03",
     "duration": "PT50S",
-    "views": 1089,
+    "views": 1090,
     "likes": 7,
     "comments": 0
    },
@@ -216,7 +225,7 @@
     "title": "스토리 명장면 모음 | 포켓몬스터 하트골드 3D 리메이크 5편",
     "date": "2026-12-03",
     "duration": "PT4M8S",
-    "views": 5960,
+    "views": 5961,
     "likes": 15,
     "comments": 0
    },
@@ -450,7 +459,7 @@
     "title": "서유기전의 마지막 한 방, 진기 #서유기전 #shorts",
     "date": "2026-11-25",
     "duration": "PT18S",
-    "views": 935,
+    "views": 934,
     "likes": 3,
     "comments": 0
    },
@@ -468,7 +477,7 @@
     "title": "서유기전 사오정, 치고 빠지는 싸움 #서유기전 #shorts",
     "date": "2026-11-25",
     "duration": "PT21S",
-    "views": 247,
+    "views": 246,
     "likes": 0,
     "comments": 0
    },
@@ -666,7 +675,7 @@
     "title": "잊혀진 게임 서유기전을 AI로 복원했습니다 #서유기전 #shorts",
     "date": "2026-11-23",
     "duration": "PT25S",
-    "views": 1622,
+    "views": 1621,
     "likes": 8,
     "comments": 0
    },
@@ -1269,7 +1278,7 @@
     "title": "반전 증폭기, 저항 두 개로 신호 10배 #shorts #회로이론 #연산증폭기",
     "date": "2026-11-07",
     "duration": "PT20S",
-    "views": 1221,
+    "views": 1223,
     "likes": 2,
     "comments": 0
    },
@@ -1796,12 +1805,12 @@
     "comments": 1
    },
    {
-    "id": "OOphsUMFL_w",
-    "title": "포켓몬 원작 음악을 롬에서 직접 꺼내기 #shorts #포켓몬 #팬게임",
+    "id": "jSo7h2GUUgU",
+    "title": "게임 음악을 롬에서 직접 꺼냈어요 | 포켓몬스터 5세대 3D리메이크 3편 음악과 낮밤",
     "date": "2026-10-27",
-    "duration": "PT58S",
-    "views": 985,
-    "likes": 7,
+    "duration": "PT3M55S",
+    "views": 3657,
+    "likes": 6,
     "comments": 1
    },
    {
@@ -2574,7 +2583,7 @@
     "title": "새내기 99%가 헷갈리는 KVL·KCL, 눈으로 보면 끝 #shorts #회로이론 #KVL",
     "date": "2026-10-09",
     "duration": "PT12S",
-    "views": 1305,
+    "views": 1307,
     "likes": 3,
     "comments": 2
    },
@@ -2844,7 +2853,7 @@
     "title": "이 신발 끈, 불량이 아니에요 #shorts #파프 #온러닝",
     "date": "2026-09-29",
     "duration": "PT38S",
-    "views": 1636,
+    "views": 1637,
     "likes": 1,
     "comments": 0
    },
@@ -3024,7 +3033,7 @@
     "title": "아이폰으로 닌텐도 3ds 게임 즐기는 법 ㄷㄷ",
     "date": "2024-06-15",
     "duration": "PT16S",
-    "views": 165525,
+    "views": 165528,
     "likes": 592,
     "comments": 21
    },
@@ -3043,14 +3052,27 @@
   "followers": 8407,
   "media": [
    {
+    "id": "17893377456689536",
+    "title": "전기전자 주목⚡ 60Hz 전원 잡음, 그 주파수만 0으로 지우는 필터.",
+    "date": "2026-12-12",
+    "type": "VIDEO",
+    "link": "https://www.instagram.com/reel/Dg1-V2Nhu5_/",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0
+   },
+   {
     "id": "18474564901190222",
     "title": "전기전자 주목⚡ 버터워스 차수가 3.21로 나오면?",
     "date": "2026-12-12",
     "type": "VIDEO",
     "link": "https://www.instagram.com/reel/Dg199VKsoKx/",
-    "likes": 0,
+    "likes": 1,
     "comments": 0,
-    "views": 0,
+    "views": 62,
     "reach": 0,
     "saved": 0,
     "shares": 0
@@ -3063,7 +3085,7 @@
     "link": "https://www.instagram.com/reel/Dg19lEKhtW4/",
     "likes": 1,
     "comments": 0,
-    "views": 37,
+    "views": 77,
     "reach": 0,
     "saved": 0,
     "shares": 0
@@ -3074,9 +3096,9 @@
     "date": "2026-12-12",
     "type": "VIDEO",
     "link": "https://www.instagram.com/reel/Dg19PnLB1ny/",
-    "likes": 0,
+    "likes": 1,
     "comments": 0,
-    "views": 102,
+    "views": 141,
     "reach": 0,
     "saved": 0,
     "shares": 0
@@ -3089,7 +3111,7 @@
     "link": "https://www.instagram.com/reel/Dg184d4B8eN/",
     "likes": 1,
     "comments": 0,
-    "views": 169,
+    "views": 187,
     "reach": 0,
     "saved": 0,
     "shares": 0
@@ -4402,7 +4424,7 @@
     "link": "https://www.instagram.com/reel/DfjXkVQiPiz/",
     "likes": 23,
     "comments": 6,
-    "views": 4684,
+    "views": 4685,
     "reach": 3471,
     "saved": 7,
     "shares": 28
@@ -4987,7 +5009,7 @@
     "link": "https://www.instagram.com/reel/DfYqQRACSA4/",
     "likes": 946,
     "comments": 1332,
-    "views": 113045,
+    "views": 113046,
     "reach": 95597,
     "saved": 804,
     "shares": 2343
@@ -6928,19 +6950,6 @@
     "reach": 331,
     "saved": 2,
     "shares": 1
-   },
-   {
-    "id": "17945623092349898",
-    "title": "그림자만 빼면 수직이 된다 🔦",
-    "date": "2026-10-14",
-    "type": "VIDEO",
-    "link": "https://www.instagram.com/reel/DeeIKDiDnPt/",
-    "likes": 5,
-    "comments": 0,
-    "views": 1686,
-    "reach": 1478,
-    "saved": 10,
-    "shares": 2
    }
   ],
   "follower_gain_by_day": {
