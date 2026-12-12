@@ -5,6 +5,15 @@
   "views": 801629,
   "videos": [
    {
+    "id": "fzT7wNu_gCY",
+    "title": "버터워스 차수 3.21? 정답은 4차 #shorts #회로이론 #버터워스",
+    "date": "2026-12-12",
+    "duration": "PT21S",
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   },
+   {
     "id": "bWbktAAohoE",
     "title": "버터워스 2차 회로, C 두 개를 한 줄로 #shorts #회로이론 #버터워스",
     "date": "2026-12-12",
@@ -27,7 +36,7 @@
     "title": "필터 4개 이었더니 컷오프 217Hz? 고차 필터 함정 #shorts #회로이론 #필터",
     "date": "2026-12-12",
     "duration": "PT25S",
-    "views": 3,
+    "views": 6,
     "likes": 0,
     "comments": 0
    },
@@ -99,7 +108,7 @@
     "title": "원작에 없던 새 시스템 총집합 | 포켓몬스터 하트골드 3D 리메이크 6편",
     "date": "2026-12-07",
     "duration": "PT4M13S",
-    "views": 8566,
+    "views": 8557,
     "likes": 36,
     "comments": 7
    },
@@ -198,7 +207,7 @@
     "title": "방울탑에 내려오는 칠색조, 3D로 다시 만든 명장면 #shorts #포켓몬 #하트골드",
     "date": "2026-12-03",
     "duration": "PT50S",
-    "views": 1090,
+    "views": 1089,
     "likes": 7,
     "comments": 0
    },
@@ -207,7 +216,7 @@
     "title": "스토리 명장면 모음 | 포켓몬스터 하트골드 3D 리메이크 5편",
     "date": "2026-12-03",
     "duration": "PT4M8S",
-    "views": 5961,
+    "views": 5960,
     "likes": 15,
     "comments": 0
    },
@@ -1355,13 +1364,13 @@
     "comments": 35
    },
    {
-    "id": "CqWeqoMKVFE",
-    "title": "휴대폰에서도 돌아가요 | 포켓몬 블랙 AI 3D 리메이크 7편 웹 버전과 모바일",
+    "id": "EQ-LSu9sjPI",
+    "title": "3D 포켓몬 블랙, 이제 휴대폰에서도 돌아가요 #shorts #포켓몬 #팬게임",
     "date": "2026-11-05",
-    "duration": "PT1M46S",
-    "views": 21146,
-    "likes": 163,
-    "comments": 35
+    "duration": "PT30S",
+    "views": 1633,
+    "likes": 14,
+    "comments": 0
    },
    {
     "id": "4DdCwzOiPpE",
@@ -1805,15 +1814,6 @@
     "comments": 0
    },
    {
-    "id": "0iNUyjoPkcQ",
-    "title": "만능 공식 하나로 1차 회로 과도응답 끝 #shorts #회로이론 #과도응답",
-    "date": "2026-10-27",
-    "duration": "PT20S",
-    "views": 238,
-    "likes": 2,
-    "comments": 0
-   },
-   {
     "id": "he4glMHux6I",
     "title": "스위치 문제, t=0⁻ → 0⁺ → ∞ 세 단계면 끝 #shorts #회로이론 #과도응답",
     "date": "2026-10-27",
@@ -1828,6 +1828,15 @@
     "date": "2026-10-27",
     "duration": "PT20S",
     "views": 301,
+    "likes": 2,
+    "comments": 0
+   },
+   {
+    "id": "11JIqOl7Kzg",
+    "title": "도형 포켓몬이 XY 모델이 되기까지 #shorts #포켓몬 #팬게임",
+    "date": "2026-10-27",
+    "duration": "PT26S",
+    "views": 1095,
     "likes": 2,
     "comments": 0
    },
@@ -2034,7 +2043,7 @@
     "title": "직접 만든 포켓몬스터 5세대 3D 리메이크 [포켓몬스터 블랙•화이트]",
     "date": "2026-10-24",
     "duration": "PT1M41S",
-    "views": 12084,
+    "views": 12086,
     "likes": 51,
     "comments": 8
    },
@@ -2255,12 +2264,12 @@
     "comments": 0
    },
    {
-    "id": "4xt4BUjJEAs",
-    "title": "딱 63Ω, 이 값만 넣으면 출렁임이 사라진다 #shorts #회로이론 #RLC회로",
+    "id": "r6hgl6bNmHM",
+    "title": "자동차 서스펜션, 수식으로 보면 전기회로랑 똑같다 #shorts #회로이론 #RLC회로",
     "date": "2026-10-18",
-    "duration": "PT20S",
-    "views": 267,
-    "likes": 1,
+    "duration": "PT23S",
+    "views": 1101,
+    "likes": 3,
     "comments": 0
    },
    {
@@ -3024,7 +3033,7 @@
     "title": "아이폰 유저가 3ds 에뮬 돌리는 방법 (How to play 3ds games in iOS with Folium)",
     "date": "2024-06-14",
     "duration": "PT2M8S",
-    "views": 97816,
+    "views": 97817,
     "likes": 463,
     "comments": 117
    }
@@ -3034,14 +3043,27 @@
   "followers": 8407,
   "media": [
    {
+    "id": "18474564901190222",
+    "title": "전기전자 주목⚡ 버터워스 차수가 3.21로 나오면?",
+    "date": "2026-12-12",
+    "type": "VIDEO",
+    "link": "https://www.instagram.com/reel/Dg199VKsoKx/",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0
+   },
+   {
     "id": "17982484395156059",
     "title": "전기전자 주목⚡ 2차 버터워스 필터는 C1 = 2/b, C2 = 1/C1 한 줄이면 끝.",
     "date": "2026-12-12",
     "type": "VIDEO",
     "link": "https://www.instagram.com/reel/Dg19lEKhtW4/",
-    "likes": 0,
+    "likes": 1,
     "comments": 0,
-    "views": 0,
+    "views": 37,
     "reach": 0,
     "saved": 0,
     "shares": 0
@@ -3054,7 +3076,7 @@
     "link": "https://www.instagram.com/reel/Dg19PnLB1ny/",
     "likes": 0,
     "comments": 0,
-    "views": 42,
+    "views": 102,
     "reach": 0,
     "saved": 0,
     "shares": 0
@@ -3067,7 +3089,7 @@
     "link": "https://www.instagram.com/reel/Dg184d4B8eN/",
     "likes": 1,
     "comments": 0,
-    "views": 133,
+    "views": 169,
     "reach": 0,
     "saved": 0,
     "shares": 0
@@ -3120,7 +3142,7 @@
     "likes": 4,
     "comments": 0,
     "views": 1728,
-    "reach": 1078,
+    "reach": 1079,
     "saved": 1,
     "shares": 0
    },
@@ -3145,7 +3167,7 @@
     "link": "https://www.instagram.com/p/Dgl1qZLjonK/",
     "likes": 77,
     "comments": 6,
-    "views": 14273,
+    "views": 14274,
     "reach": 4382,
     "saved": 12,
     "shares": 4
@@ -6919,19 +6941,6 @@
     "reach": 1478,
     "saved": 10,
     "shares": 2
-   },
-   {
-    "id": "18119287234767153",
-    "title": "역행렬은 되감기 버튼이에요 ⏪",
-    "date": "2026-10-14",
-    "type": "VIDEO",
-    "link": "https://www.instagram.com/reel/DeeIHJwiTvX/",
-    "likes": 10,
-    "comments": 0,
-    "views": 2301,
-    "reach": 2073,
-    "saved": 9,
-    "shares": 21
    }
   ],
   "follower_gain_by_day": {
