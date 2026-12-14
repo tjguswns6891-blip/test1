@@ -5,11 +5,20 @@
   "views": 803845,
   "videos": [
    {
+    "id": "IIVPr4ZsZiQ",
+    "title": "2D 전망대가 3D로 펼쳐졌다 #shorts #포켓몬 #블랙2",
+    "date": "2026-12-14",
+    "duration": "P0D",
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   },
+   {
     "id": "X5iJ0jxaIEw",
     "title": "노치 필터, 60Hz 잡음만 0으로 (트윈 T) #shorts #회로이론 #노치필터",
     "date": "2026-12-12",
     "duration": "PT23S",
-    "views": 335,
+    "views": 343,
     "likes": 0,
     "comments": 0
    },
@@ -18,7 +27,7 @@
     "title": "버터워스 차수 3.21? 정답은 4차 #shorts #회로이론 #버터워스",
     "date": "2026-12-12",
     "duration": "PT21S",
-    "views": 131,
+    "views": 132,
     "likes": 0,
     "comments": 0
    },
@@ -36,7 +45,7 @@
     "title": "버터워스 필터, 몇 차든 컷오프는 0.707 #shorts #회로이론 #버터워스",
     "date": "2026-12-12",
     "duration": "PT23S",
-    "views": 53,
+    "views": 56,
     "likes": 0,
     "comments": 0
    },
@@ -45,7 +54,7 @@
     "title": "필터 4개 이었더니 컷오프 217Hz? 고차 필터 함정 #shorts #회로이론 #필터",
     "date": "2026-12-12",
     "duration": "PT25S",
-    "views": 208,
+    "views": 213,
     "likes": 0,
     "comments": 0
    },
@@ -99,7 +108,7 @@
     "title": "능동 필터 3분 정리 | OP amp 저역·고역 통과, 스케일링, 대역 필터 (회로이론 15장 1편)",
     "date": "2026-12-09",
     "duration": "PT3M",
-    "views": 50,
+    "views": 51,
     "likes": 1,
     "comments": 0
    },
@@ -108,7 +117,7 @@
     "title": "능동 필터, 필터에 OP amp 넣는 이유 3가지 #shorts #회로이론 #능동필터",
     "date": "2026-12-09",
     "duration": "PT20S",
-    "views": 274,
+    "views": 276,
     "likes": 4,
     "comments": 0
    },
@@ -117,7 +126,7 @@
     "title": "원작에 없던 새 시스템 총집합 | 포켓몬스터 하트골드 3D 리메이크 6편",
     "date": "2026-12-07",
     "duration": "PT4M13S",
-    "views": 8618,
+    "views": 8620,
     "likes": 37,
     "comments": 7
    },
@@ -261,7 +270,7 @@
     "title": "포켓몬스터 하트골드 3D 리메이크 트레일러 | AI로 직접 만든 4세대 리메이크 #shorts #포켓몬 #하트골드",
     "date": "2026-11-30",
     "duration": "PT1M5S",
-    "views": 1168,
+    "views": 1171,
     "likes": 15,
     "comments": 3
    },
@@ -288,7 +297,7 @@
     "title": "배틀 시작부터 달라진 3D 하트골드 #shorts #포켓몬 #하트골드",
     "date": "2026-11-29",
     "duration": "PT45S",
-    "views": 1093,
+    "views": 1094,
     "likes": 6,
     "comments": 0
    },
@@ -576,7 +585,7 @@
     "title": "서유기전, 어떤 캐릭터로 시작할까? 손오공·저팔계·사오정·삼장법사 | 서유기전 복원 2편",
     "date": "2026-11-24",
     "duration": "PT1M48S",
-    "views": 627,
+    "views": 628,
     "likes": 9,
     "comments": 4
    },
@@ -684,7 +693,7 @@
     "title": "서비스 끝난 게임 서유기전, AI로 다시 만들었습니다 | 서유기전 복원 1편",
     "date": "2026-11-23",
     "duration": "PT2M39S",
-    "views": 858,
+    "views": 862,
     "likes": 15,
     "comments": 3
    },
@@ -729,7 +738,7 @@
     "title": "하트골드를 AI로 3D 리메이크했습니다 | 포켓몬스터 하트골드 3D 리메이크 1편",
     "date": "2026-11-21",
     "duration": "PT4M4S",
-    "views": 10824,
+    "views": 10825,
     "likes": 39,
     "comments": 21
    },
@@ -739,7 +748,7 @@
     "date": "2026-11-21",
     "duration": "PT30S",
     "views": 4775,
-    "likes": 9,
+    "likes": 8,
     "comments": 0
    },
    {
@@ -819,7 +828,7 @@
     "title": "해저유적부터 블랙시티까지, 클리어 후 콘텐츠 #shorts #포켓몬 #팬게임",
     "date": "2026-11-14",
     "duration": "PT32S",
-    "views": 1332,
+    "views": 1333,
     "likes": 6,
     "comments": 0
    },
@@ -1346,12 +1355,12 @@
     "comments": 0
    },
    {
-    "id": "gIk3cx7PDmI",
-    "title": "보드선도, 직선 두 개면 끝 #shorts #회로이론 #보드선도",
+    "id": "8NyPLfplB-o",
+    "title": "차단 주파수 −3dB, 왜 하필 3일까 #shorts #회로이론 #차단주파수",
     "date": "2026-11-06",
-    "duration": "PT22S",
-    "views": 437,
-    "likes": 0,
+    "duration": "PT21S",
+    "views": 900,
+    "likes": 8,
     "comments": 0
    },
    {
@@ -1368,7 +1377,7 @@
     "title": "휴대폰에서도 돌아가요 | 포켓몬 블랙 AI 3D 리메이크 7편 웹 버전과 모바일",
     "date": "2026-11-05",
     "duration": "PT1M46S",
-    "views": 21303,
+    "views": 21310,
     "likes": 163,
     "comments": 35
    },
@@ -1377,7 +1386,7 @@
     "title": "3D 포켓몬 블랙, 이제 휴대폰에서도 돌아가요 #shorts #포켓몬 #팬게임",
     "date": "2026-11-05",
     "duration": "PT30S",
-    "views": 1651,
+    "views": 1654,
     "likes": 14,
     "comments": 0
    },
@@ -1602,7 +1611,7 @@
     "title": "Y결선 델타결선, 한 줄로 끝 #shorts #회로이론 #Y결선",
     "date": "2026-11-02",
     "duration": "PT20S",
-    "views": 1837,
+    "views": 1844,
     "likes": 7,
     "comments": 0
    },
@@ -1755,7 +1764,7 @@
     "title": "하나지방 도시들을 3D로 | 포켓몬스터 5세대 AI 3D 리메이크 공개 영상 버전2",
     "date": "2026-10-27",
     "duration": "PT41S",
-    "views": 10041,
+    "views": 10042,
     "likes": 40,
     "comments": 13
    },
@@ -1764,7 +1773,7 @@
     "title": "포켓몬스터 5세대를 3D로 리메이크했습니다 | AI 3D 리메이크 공개 영상",
     "date": "2026-10-27",
     "duration": "PT1M16S",
-    "views": 12471,
+    "views": 12474,
     "likes": 50,
     "comments": 8
    },
@@ -1805,12 +1814,12 @@
     "comments": 1
    },
    {
-    "id": "jSo7h2GUUgU",
-    "title": "게임 음악을 롬에서 직접 꺼냈어요 | 포켓몬스터 5세대 3D리메이크 3편 음악과 낮밤",
+    "id": "OOphsUMFL_w",
+    "title": "포켓몬 원작 음악을 롬에서 직접 꺼내기 #shorts #포켓몬 #팬게임",
     "date": "2026-10-27",
-    "duration": "PT3M55S",
-    "views": 3658,
-    "likes": 6,
+    "duration": "PT58S",
+    "views": 985,
+    "likes": 7,
     "comments": 1
    },
    {
@@ -1836,7 +1845,7 @@
     "title": "RL 회로, 인덕터는 전류를 붙잡는다 τ = L/R #shorts #회로이론 #RL회로",
     "date": "2026-10-27",
     "duration": "PT20S",
-    "views": 301,
+    "views": 303,
     "likes": 2,
     "comments": 0
    },
@@ -2052,7 +2061,7 @@
     "title": "직접 만든 포켓몬스터 5세대 3D 리메이크 [포켓몬스터 블랙•화이트]",
     "date": "2026-10-24",
     "duration": "PT1M41S",
-    "views": 12123,
+    "views": 12124,
     "likes": 51,
     "comments": 8
    },
@@ -2160,7 +2169,7 @@
     "title": "망 해석, 가운데 저항에서 다 틀려요 #shorts #회로이론 #망해석",
     "date": "2026-10-20",
     "duration": "PT24S",
-    "views": 131,
+    "views": 133,
     "likes": 1,
     "comments": 0
    },
@@ -2187,7 +2196,7 @@
     "title": "회로이론 해석 기본 한 번에 정리 | 전압·전류 분배, 마디 해석, 망 해석, 전원 변환, 종속 전원",
     "date": "2026-10-20",
     "duration": "PT4M55S",
-    "views": 505,
+    "views": 506,
     "likes": 12,
     "comments": 0
    },
@@ -2223,7 +2232,7 @@
     "title": "테브난 정리, 8V와 2Ω 두 숫자면 끝 #shorts #회로이론 #테브난",
     "date": "2026-10-20",
     "duration": "PT19S",
-    "views": 929,
+    "views": 935,
     "likes": 4,
     "comments": 1
    },
@@ -2475,7 +2484,7 @@
     "title": "테브난 외웠으면 노턴은 공짜다 #shorts #회로이론 #노턴정리",
     "date": "2026-10-14",
     "duration": "PT29S",
-    "views": 1766,
+    "views": 1767,
     "likes": 7,
     "comments": 0
    },
@@ -2592,7 +2601,7 @@
     "title": "페이저 아직도 외우세요? 돌아가는 화살표면 끝 #shorts #회로이론 #페이저",
     "date": "2026-10-09",
     "duration": "PT11S",
-    "views": 1619,
+    "views": 1620,
     "likes": 8,
     "comments": 1
    },
@@ -2880,7 +2889,7 @@
     "title": "대학생이 파프(PAF) 신는 가장 현실적인 방법 | 온러닝 × Post Archieve Faction[PAF] 클라우드소마 언박싱",
     "date": "2026-09-29",
     "duration": "PT5M11S",
-    "views": 2632,
+    "views": 2639,
     "likes": 3,
     "comments": 4
    },
@@ -2907,7 +2916,7 @@
     "title": "QQQ 지금 사도 될까? 50년 데이터가 말하는 확률 #shorts #QQQ #나스닥",
     "date": "2026-09-28",
     "duration": "PT27S",
-    "views": 5114,
+    "views": 5118,
     "likes": 11,
     "comments": 0
    },
@@ -3015,7 +3024,7 @@
     "title": "아이폰으로 3ds 포켓몬게임 하는데 치트도 가능해짐 ㄷㄷ",
     "date": "2024-06-24",
     "duration": "PT16S",
-    "views": 55112,
+    "views": 55115,
     "likes": 204,
     "comments": 6
    },
@@ -3033,7 +3042,7 @@
     "title": "아이폰으로 닌텐도 3ds 게임 즐기는 법 ㄷㄷ",
     "date": "2024-06-15",
     "duration": "PT16S",
-    "views": 165737,
+    "views": 165747,
     "likes": 592,
     "comments": 21
    },
@@ -3049,7 +3058,7 @@
   ]
  },
  "instagram": {
-  "followers": 8484,
+  "followers": 8500,
   "media": [
    {
     "id": "18120985382021216",
@@ -3057,12 +3066,12 @@
     "date": "2026-12-13",
     "type": "VIDEO",
     "link": "https://www.instagram.com/reel/Dg4PWwIMJzP/",
-    "likes": 128,
-    "comments": 80,
-    "views": 10748,
-    "reach": 8581,
-    "saved": 41,
-    "shares": 103
+    "likes": 161,
+    "comments": 102,
+    "views": 12614,
+    "reach": 10103,
+    "saved": 55,
+    "shares": 130
    },
    {
     "id": "18152811208489627",
@@ -3070,12 +3079,12 @@
     "date": "2026-12-13",
     "type": "VIDEO",
     "link": "https://www.instagram.com/reel/Dg4HaLtPILQ/",
-    "likes": 105,
-    "comments": 134,
-    "views": 20198,
-    "reach": 17259,
-    "saved": 35,
-    "shares": 124
+    "likes": 110,
+    "comments": 149,
+    "views": 21151,
+    "reach": 18201,
+    "saved": 39,
+    "shares": 128
    },
    {
     "id": "17981382762157175",
@@ -3083,10 +3092,10 @@
     "date": "2026-12-13",
     "type": "VIDEO",
     "link": "https://www.instagram.com/reel/Dg4G359OlLe/",
-    "likes": 17,
-    "comments": 26,
-    "views": 6969,
-    "reach": 5718,
+    "likes": 19,
+    "comments": 27,
+    "views": 7235,
+    "reach": 5943,
     "saved": 7,
     "shares": 26
    },
@@ -3098,8 +3107,8 @@
     "link": "https://www.instagram.com/reel/Dg1-V2Nhu5_/",
     "likes": 8,
     "comments": 0,
-    "views": 3035,
-    "reach": 2243,
+    "views": 3080,
+    "reach": 2288,
     "saved": 13,
     "shares": 11
    },
@@ -3111,8 +3120,8 @@
     "link": "https://www.instagram.com/reel/Dg199VKsoKx/",
     "likes": 3,
     "comments": 0,
-    "views": 2742,
-    "reach": 2030,
+    "views": 2798,
+    "reach": 2063,
     "saved": 2,
     "shares": 8
    },
@@ -3124,8 +3133,8 @@
     "link": "https://www.instagram.com/reel/Dg19lEKhtW4/",
     "likes": 5,
     "comments": 0,
-    "views": 2735,
-    "reach": 2027,
+    "views": 2761,
+    "reach": 2052,
     "saved": 5,
     "shares": 4
    },
@@ -3137,8 +3146,8 @@
     "link": "https://www.instagram.com/reel/Dg19PnLB1ny/",
     "likes": 3,
     "comments": 0,
-    "views": 2233,
-    "reach": 1505,
+    "views": 2276,
+    "reach": 1533,
     "saved": 2,
     "shares": 0
    },
@@ -3150,8 +3159,8 @@
     "link": "https://www.instagram.com/reel/Dg184d4B8eN/",
     "likes": 7,
     "comments": 0,
-    "views": 2673,
-    "reach": 2044,
+    "views": 2710,
+    "reach": 2077,
     "saved": 6,
     "shares": 4
    },
@@ -3163,8 +3172,8 @@
     "link": "https://www.instagram.com/reel/DguOJ6SOr7v/",
     "likes": 3,
     "comments": 0,
-    "views": 2871,
-    "reach": 2113,
+    "views": 2890,
+    "reach": 2132,
     "saved": 2,
     "shares": 11
    },
@@ -3176,8 +3185,8 @@
     "link": "https://www.instagram.com/reel/DguNynOyRTt/",
     "likes": 18,
     "comments": 1,
-    "views": 3240,
-    "reach": 2418,
+    "views": 3261,
+    "reach": 2431,
     "saved": 13,
     "shares": 5
    },
@@ -3189,8 +3198,8 @@
     "link": "https://www.instagram.com/reel/DguNdVJR2RN/",
     "likes": 8,
     "comments": 0,
-    "views": 2902,
-    "reach": 2093,
+    "views": 2917,
+    "reach": 2101,
     "saved": 2,
     "shares": 1
    },
@@ -3202,8 +3211,8 @@
     "link": "https://www.instagram.com/reel/DguND43hZWT/",
     "likes": 5,
     "comments": 0,
-    "views": 1888,
-    "reach": 1178,
+    "views": 1915,
+    "reach": 1200,
     "saved": 1,
     "shares": 0
    },
@@ -3215,8 +3224,8 @@
     "link": "https://www.instagram.com/reel/DguMfMqNx5O/",
     "likes": 7,
     "comments": 0,
-    "views": 3096,
-    "reach": 2382,
+    "views": 3116,
+    "reach": 2398,
     "saved": 12,
     "shares": 11
    },
@@ -3228,8 +3237,8 @@
     "link": "https://www.instagram.com/p/Dgl1qZLjonK/",
     "likes": 79,
     "comments": 6,
-    "views": 14583,
-    "reach": 4514,
+    "views": 14635,
+    "reach": 4532,
     "saved": 13,
     "shares": 4
    },
@@ -3241,8 +3250,8 @@
     "link": "https://www.instagram.com/reel/DghsEsSTOu5/",
     "likes": 12,
     "comments": 0,
-    "views": 3490,
-    "reach": 2552,
+    "views": 3501,
+    "reach": 2563,
     "saved": 7,
     "shares": 1
    },
@@ -3254,7 +3263,7 @@
     "link": "https://www.instagram.com/reel/DghrxxGJMZE/",
     "likes": 20,
     "comments": 0,
-    "views": 3965,
+    "views": 3977,
     "reach": 2954,
     "saved": 12,
     "shares": 15
@@ -3267,8 +3276,8 @@
     "link": "https://www.instagram.com/reel/DghiY_vuiYH/",
     "likes": 10,
     "comments": 6,
-    "views": 3956,
-    "reach": 2831,
+    "views": 3983,
+    "reach": 2847,
     "saved": 0,
     "shares": 5
    },
@@ -3280,8 +3289,8 @@
     "link": "https://www.instagram.com/reel/DghiDesT1Z3/",
     "likes": 14,
     "comments": 1,
-    "views": 3535,
-    "reach": 2249,
+    "views": 3572,
+    "reach": 2267,
     "saved": 1,
     "shares": 4
    },
@@ -3292,9 +3301,9 @@
     "type": "VIDEO",
     "link": "https://www.instagram.com/reel/DgXeAfvtKmx/",
     "likes": 313,
-    "comments": 356,
-    "views": 10203,
-    "reach": 7093,
+    "comments": 360,
+    "views": 10269,
+    "reach": 7103,
     "saved": 90,
     "shares": 161
    },
@@ -3319,7 +3328,7 @@
     "link": "https://www.instagram.com/reel/DgTweJXSMlr/",
     "likes": 29,
     "comments": 14,
-    "views": 7441,
+    "views": 7442,
     "reach": 5612,
     "saved": 7,
     "shares": 1
@@ -3371,7 +3380,7 @@
     "link": "https://www.instagram.com/reel/DgRPKyHuGUw/",
     "likes": 8,
     "comments": 2,
-    "views": 4636,
+    "views": 4637,
     "reach": 3802,
     "saved": 6,
     "shares": 3
@@ -3488,7 +3497,7 @@
     "link": "https://www.instagram.com/reel/DgNKNTByd11/",
     "likes": 9,
     "comments": 0,
-    "views": 3722,
+    "views": 3723,
     "reach": 2984,
     "saved": 6,
     "shares": 8
@@ -3930,7 +3939,7 @@
     "link": "https://www.instagram.com/reel/DgCReZhjWY3/",
     "likes": 131,
     "comments": 295,
-    "views": 22517,
+    "views": 22519,
     "reach": 19125,
     "saved": 71,
     "shares": 161
@@ -3969,7 +3978,7 @@
     "link": "https://www.instagram.com/reel/Df_tKTBlN06/",
     "likes": 905,
     "comments": 37,
-    "views": 124405,
+    "views": 124412,
     "reach": 108552,
     "saved": 491,
     "shares": 1227
@@ -4021,7 +4030,7 @@
     "link": "https://www.instagram.com/p/Df8TvI6lfIU/",
     "likes": 2048,
     "comments": 2893,
-    "views": 262837,
+    "views": 262886,
     "reach": 138624,
     "saved": 2524,
     "shares": 7776
@@ -4203,8 +4212,8 @@
     "link": "https://www.instagram.com/reel/DftbIdUiq3b/",
     "likes": 118,
     "comments": 58,
-    "views": 12580,
-    "reach": 10368,
+    "views": 12581,
+    "reach": 10369,
     "saved": 47,
     "shares": 103
    },
@@ -4320,7 +4329,7 @@
     "link": "https://www.instagram.com/reel/Dfn_uz-GRNs/",
     "likes": 49,
     "comments": 8,
-    "views": 7996,
+    "views": 7997,
     "reach": 6452,
     "saved": 15,
     "shares": 5
@@ -4333,7 +4342,7 @@
     "link": "https://www.instagram.com/reel/Dfn_ZA6DeWt/",
     "likes": 35,
     "comments": 1,
-    "views": 6292,
+    "views": 6293,
     "reach": 4674,
     "saved": 8,
     "shares": 7
@@ -4593,7 +4602,7 @@
     "link": "https://www.instagram.com/reel/Dfgr2bXlDCC/",
     "likes": 67,
     "comments": 31,
-    "views": 8943,
+    "views": 8945,
     "reach": 7095,
     "saved": 14,
     "shares": 56
@@ -4763,7 +4772,7 @@
     "likes": 2,
     "comments": 0,
     "views": 1524,
-    "reach": 1071,
+    "reach": 1073,
     "saved": 0,
     "shares": 0
    },
@@ -4970,9 +4979,9 @@
     "link": "https://www.instagram.com/reel/DfbFTNnjEu6/",
     "likes": 31,
     "comments": 4,
-    "views": 5717,
+    "views": 5719,
     "reach": 4560,
-    "saved": 28,
+    "saved": 27,
     "shares": 35
    },
    {
@@ -5046,11 +5055,11 @@
     "date": "2026-11-06",
     "type": "VIDEO",
     "link": "https://www.instagram.com/reel/DfYqQRACSA4/",
-    "likes": 955,
-    "comments": 1345,
-    "views": 114065,
-    "reach": 96389,
-    "saved": 811,
+    "likes": 956,
+    "comments": 1350,
+    "views": 114096,
+    "reach": 96484,
+    "saved": 812,
     "shares": 2386
    },
    {
@@ -5178,8 +5187,8 @@
     "link": "https://www.instagram.com/reel/DfWspJjjPuh/",
     "likes": 345,
     "comments": 796,
-    "views": 63882,
-    "reach": 54245,
+    "views": 63884,
+    "reach": 54247,
     "saved": 278,
     "shares": 744
    },
@@ -5217,9 +5226,9 @@
     "link": "https://www.instagram.com/reel/DfWadZjGb4N/",
     "likes": 140,
     "comments": 10,
-    "views": 28152,
+    "views": 28153,
     "reach": 23703,
-    "saved": 183,
+    "saved": 182,
     "shares": 323
    },
    {
@@ -5268,11 +5277,11 @@
     "type": "CAROUSEL_ALBUM",
     "link": "https://www.instagram.com/p/DfVrspdjfW5/",
     "likes": 478,
-    "comments": 905,
-    "views": 47938,
-    "reach": 28857,
-    "saved": 958,
-    "shares": 372
+    "comments": 906,
+    "views": 47985,
+    "reach": 28865,
+    "saved": 961,
+    "shares": 375
    },
    {
     "id": "18105928478009568",
@@ -5385,7 +5394,7 @@
     "type": "CAROUSEL_ALBUM",
     "link": "https://www.instagram.com/p/DfSEGQKIC5i/",
     "likes": 1141,
-    "comments": 2196,
+    "comments": 2194,
     "views": 136797,
     "reach": 74152,
     "saved": 695,
@@ -5568,7 +5577,7 @@
     "link": "https://www.instagram.com/reel/DfOes__kUdm/",
     "likes": 3119,
     "comments": 2323,
-    "views": 119515,
+    "views": 119517,
     "reach": 91100,
     "saved": 1173,
     "shares": 2895
@@ -5841,8 +5850,8 @@
     "link": "https://www.instagram.com/reel/DfBXpQZkkzA/",
     "likes": 2008,
     "comments": 45,
-    "views": 122891,
-    "reach": 108028,
+    "views": 122892,
+    "reach": 108029,
     "saved": 654,
     "shares": 2550
    },
@@ -5880,9 +5889,9 @@
     "link": "https://www.instagram.com/reel/De_4Kb7lSR4/",
     "likes": 14567,
     "comments": 192,
-    "views": 340140,
+    "views": 340170,
     "reach": 244658,
-    "saved": 5296,
+    "saved": 5295,
     "shares": 8335
    },
    {
@@ -6179,7 +6188,7 @@
     "link": "https://www.instagram.com/p/De6TV69laeH/",
     "likes": 6,
     "comments": 0,
-    "views": 2530,
+    "views": 2532,
     "reach": 923,
     "saved": 9,
     "shares": 3
