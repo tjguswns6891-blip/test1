@@ -84,9 +84,12 @@ jobs:
           TITLE: ${{ inputs.title }}
           DESC: ${{ inputs.description }}
           TAGS: ${{ inputs.tags }}
+          THUMB: ${{ inputs.thumbnail }}
         run: |
+          thumb=""
+          if [ -n "$THUMB" ]; then git fetch --quiet --depth 1 origin video-files; mkdir -p media; thumb="media/thumb.${THUMB##*.}"; git show "FETCH_HEAD:$THUMB" > "$thumb"; fi
           python3 publish/upload.py youtube-update "$VIDEO_ID" --title "$TITLE" \
-            --description "$(printf '%b' "$DESC")" --tags "$TAGS"
+            --description "$(printf '%b' "$DESC")" --tags "$TAGS" ${thumb:+--thumbnail "$thumb"}
       - name: List YouTube videos
         if: inputs.platform == 'youtube-list'
         env:

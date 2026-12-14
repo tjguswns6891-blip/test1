@@ -142,6 +142,13 @@ def youtube_update(args):
     request("PUT", "https://www.googleapis.com/youtube/v3/videos?part=snippet",
             data=json.dumps({"id": args.video_id, "snippet": snippet}).encode(),
             headers={**auth, "Content-Type": "application/json; charset=UTF-8"})
+    if args.thumbnail:
+        with open(args.thumbnail, "rb") as f:
+            data = f.read()
+        ctype = mimetypes.guess_type(args.thumbnail)[0] or "image/png"
+        request("POST", f"https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={args.video_id}",
+                data=data, headers={**auth, "Content-Type": ctype})
+        print("썸네일 교체 완료")
     print(f"유튜브 수정 완료: https://youtu.be/{args.video_id} ({snippet['title']})")
     write_summary(f"유튜브 수정: https://youtu.be/{args.video_id}")
 
@@ -633,6 +640,7 @@ def main():
     up.add_argument("--title", default="")
     up.add_argument("--description", default="")
     up.add_argument("--tags", default="")
+    up.add_argument("--thumbnail", default="")
 
     sub.add_parser("youtube-list")
     sub.add_parser("queue")
