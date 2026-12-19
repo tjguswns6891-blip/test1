@@ -56,8 +56,8 @@ jobs:
       - name: Install
         run: |
           sudo apt-get -qq update > /dev/null || true; sudo apt-get -qq -o DPkg::Lock::Timeout=120 install -y ffmpeg > /dev/null
-          pip install --quiet torch torchaudio --index-url https://download.pytorch.org/whl/cpu
-          pip install --quiet voxcpm faster-whisper "av<17" soundfile numpy librosa
+          pip install --quiet "torch==2.15.0" "torchaudio==2.11.1" --index-url https://download.pytorch.org/whl/cpu
+          pip install --quiet "voxcpm==2.0.3" faster-whisper "av<17" soundfile numpy librosa
           pip list 2>/dev/null | grep -i -E "voxcpm|torch|whisper|^av "
       - name: Reference voice
         run: |
