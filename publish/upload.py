@@ -384,13 +384,26 @@ def queue(args):
     now = datetime.datetime.now(datetime.timezone.utc)
     slots = {"long": 1, "clip": 1, "card": 1, "en": 1}  # en = 해외(영어) 계정 릴스
 
+    def git_has(path):
+        return subprocess.run(["git", "cat-file", "-e", f"FETCH_HEAD:{path}"], capture_output=True).returncode == 0
+
+    def parts(path):
+        # 100MB 넘는 영상은 path.p0, path.p1, ... 조각으로 올려 두면 순서대로 이어 붙인다.
+        found, i = [], 0
+        while git_has(f"{path}.p{i}"):
+            found.append(f"{path}.p{i}")
+            i += 1
+        return found
+
     def ready_file(path):
-        return path and subprocess.run(["git", "cat-file", "-e", f"FETCH_HEAD:{path}"], capture_output=True).returncode == 0
+        return bool(path) and (git_has(path) or bool(parts(path)))
 
     def fetch(path):
         out = os.path.join("media", os.path.basename(path))
+        pieces = [path] if git_has(path) else parts(path)
         with open(out, "wb") as f:
-            f.write(subprocess.run(["git", "show", f"FETCH_HEAD:{path}"], check=True, capture_output=True).stdout)
+            for piece in pieces:
+                f.write(subprocess.run(["git", "show", f"FETCH_HEAD:{piece}"], check=True, capture_output=True).stdout)
         return out
 
     def fill(text):
